@@ -1,1 +1,1 @@
-<img width="1381" height="579" alt="UmlWheaterStation" src="https://github.com/user-attachments/assets/07e33700-25fb-485d-9261-32ec9f825c23" />
+<img width="1381" height="654" alt="UmlWheaterStation drawio" src="https://github.com/user-attachments/assets/241f824e-7fd3-4799-bddf-f8b778c4dd23" />
