@@ -6,8 +6,10 @@ package observer;
 
 /**
  *
- * @author Estudiantes
+ * @author Carlos Julian Rojas Romero
  */
-public class Observer {
-    
+
+public interface Observer {
+    void update(float temp, float humidity, float pressure);
 }
+

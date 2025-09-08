@@ -6,8 +6,13 @@ package subject;
 
 /**
  *
- * @author Estudiantes
+ * @author Carlos Julian Rojas Romero
  */
-public class Subject {
-    
+
+import observer.Observer;
+
+public interface Subject {
+    void registerObserver(Observer o);
+    void removeObserver(Observer o);
+    void notifyObservers();
 }

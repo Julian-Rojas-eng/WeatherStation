@@ -6,8 +6,10 @@ package observer;
 
 /**
  *
- * @author Estudiantes
+ * @author Carlos Julian Rojas Romero
  */
-public class DisplayElement {
-    
+
+public interface DisplayElement {
+    void display();
 }
+
